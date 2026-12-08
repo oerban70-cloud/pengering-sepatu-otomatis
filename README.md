@@ -7,7 +7,7 @@ ambang kering, pemanas mati sendiri dan buzzer berbunyi. Timer pengaman
 memastikan pemanas tidak pernah menyala semalaman.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/kzJKxC5Y4oc
 
 ## Komponen
 
