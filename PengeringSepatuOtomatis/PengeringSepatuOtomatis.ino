@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/kzJKxC5Y4oc
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Pengering Sepatu Otomatis — ESP32 + DHT22 + Relay + LCD I2C + Buzzer
 //
 // Cara kerja:
